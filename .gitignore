@@ -1,0 +1,4 @@
+includeDB.inc.php
+.env
+/vendor/
+*.log
